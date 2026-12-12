@@ -1,0 +1,23 @@
+/* Two versions of the site, a click apart: the strip across the top and the line in the footer (versions.js). Scoped to
+   its own classes, so no page's own styles are touched. Colours follow both switches the site has: data-contrast (the
+   shell's pages) and data-theme (the others). Verdigris, brass, parchment and ink only: red and blue are kept for party
+   data. */
+.tca-ver{--v-bg:#F3E8D3;--v-ink:#4A3410;--v-line:#D9C9A6;--v-focus:#2F6B5E;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 14px;margin:0;box-sizing:border-box;position:relative;z-index:1;
+  padding:2px max(14px,env(safe-area-inset-right)) 2px max(14px,env(safe-area-inset-left));
+  background:var(--v-bg);color:var(--v-ink);border-bottom:1px solid var(--v-line);text-align:center;
+  font-family:var(--font-ui,"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif);font-size:15px;line-height:1.35;font-weight:400;letter-spacing:0;text-transform:none}
+.tca-ver *{box-sizing:border-box}
+.tca-ver-next{--v-bg:#2F6B5E;--v-ink:#FFFDF8;--v-line:#24554A;--v-focus:#FFFDF8}
+:root:is([data-contrast="dark"],[data-theme="dark"]) .tca-ver{--v-bg:#2F2618;--v-ink:#E8C988;--v-line:#4A3B22;--v-focus:#7FD0BC}
+:root:is([data-contrast="dark"],[data-theme="dark"]) .tca-ver-next{--v-bg:#1B302B;--v-ink:#CFEBE3;--v-line:#2C4A42;--v-focus:#7FD0BC}
+:root[data-contrast="high"] .tca-ver,:root[data-contrast="high"] .tca-ver-next{--v-bg:#FFFFFF;--v-ink:#000000;--v-line:#000000;--v-focus:#000000}
+.tca-ver-tag{font-weight:700;font-size:12px;letter-spacing:.05em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:1px 9px;white-space:nowrap}
+.tca-ver a.tca-ver-go{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px;cursor:pointer}
+.tca-ver button{-webkit-appearance:none;appearance:none;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px;min-height:36px;padding:4px 12px;margin:4px 0;cursor:pointer}
+.tca-ver button.tca-ver-x{border:0;min-width:44px;min-height:44px;padding:0;margin:0;font-size:22px;line-height:1}
+.tca-ver :is(a,button):focus-visible{outline:3px solid var(--v-focus);outline-offset:2px;border-radius:6px}
+.tca-ver-foot{margin:.6rem 0 0;font-size:.95em}
+.tca-ver-foot a{color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@media (max-width:560px){.tca-ver{font-size:14px;gap:0 10px}}
+@media print{.tca-ver,.tca-ver-foot{display:none!important}}

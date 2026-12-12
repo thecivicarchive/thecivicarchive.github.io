@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Civic Archive//Congress coming up//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Congress: the Senate floor
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:clo-hr1520-119-2026-12-09@thecivicarchive.org
+DTSTAMP:20261212T051903Z
+SEQUENCE:4
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Senate cloture vote expected: H.R. 1520
+DESCRIPTION:A vote to end debate on motion to concur in the House amendment
+  to the Senate amendment to H.R. 1520\nMoved from an earlier time.\nTimes 
+ can change\; the chamber's own schedule is the authority.\nPosted by the c
+ hamber: https://www.congress.gov/bill/119th-congress/house-bill/1520\nFrom
+  The Civic Archive: https://thecivicarchive.org/us/#coming
+URL:https://www.congress.gov/bill/119th-congress/house-bill/1520
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-2026-12-14@thecivicarchive.org
+DTSTAMP:20261212T051903Z
+SEQUENCE:0
+DTSTART:20261214T200000Z
+DTEND:20261214T210000Z
+SUMMARY:The Senate meets
+DESCRIPTION:The Senate meets\nTimes can change\; the chamber's own schedule
+  is the authority.\nPosted by the chamber: https://www.senate.gov/legislat
+ ive/schedule/floor_schedule.htm\nFrom The Civic Archive: https://thecivica
+ rchive.org/us/#coming
+URL:https://www.senate.gov/legislative/schedule/floor_schedule.htm
+END:VEVENT
+END:VCALENDAR
