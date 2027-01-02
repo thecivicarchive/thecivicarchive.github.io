@@ -1,0 +1,163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Civic Archive//Congress coming up//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Congress: everything coming up
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:hf-2026-12-28-hjres@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:On the House floor this week: H.J. Res. ___
+DESCRIPTION:To direct the removal of United States Armed Forces from hostil
+ ities within or against the Islamic Republic of Iran that have not been au
+ thorized by Congress.\nThe House posts its bills for the week\, not a day 
+ or time for each.\nTimes can change\; the chamber's own schedule is the au
+ thority.\nPosted by the chamber: https://docs.house.gov/floor/\nFrom The C
+ ivic Archive: https://thecivicarchive.org/us/#coming
+URL:https://docs.house.gov/floor/
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-2026-12-28-hr@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:On the House floor this week: H.R. ___
+DESCRIPTION:INSULIN Act of 2027\nThe House posts its bills for the week\, n
+ ot a day or time for each.\nTimes can change\; the chamber's own schedule 
+ is the authority.\nPosted by the chamber: https://docs.house.gov/floor/\nF
+ rom The Civic Archive: https://thecivicarchive.org/us/#coming
+URL:https://docs.house.gov/floor/
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-2026-12-28-hr1@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:On the House floor this week: H.R. 1
+DESCRIPTION:Protecting Healthcare and Lowering Costs Act of 2027\nThe House
+  posts its bills for the week\, not a day or time for each.\nTimes can cha
+ nge\; the chamber's own schedule is the authority.\nPosted by the chamber:
+  https://docs.house.gov/floor/\nFrom The Civic Archive: https://thecivicar
+ chive.org/us/#coming
+URL:https://docs.house.gov/floor/
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-2026-12-28-hr10@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:On the House floor this week: H.R. 10
+DESCRIPTION:Richard L. Trumka Protecting the Right to Organize Act of 2027\
+ nThe House posts its bills for the week\, not a day or time for each.\nTim
+ es can change\; the chamber's own schedule is the authority.\nPosted by th
+ e chamber: https://docs.house.gov/floor/\nFrom The Civic Archive: https://
+ thecivicarchive.org/us/#coming
+URL:https://docs.house.gov/floor/
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-2026-12-28-hr2@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:On the House floor this week: H.R. 2
+DESCRIPTION:Women's Health Protection Act of 2027\nThe House posts its bill
+ s for the week\, not a day or time for each.\nTimes can change\; the chamb
+ er's own schedule is the authority.\nPosted by the chamber: https://docs.h
+ ouse.gov/floor/\nFrom The Civic Archive: https://thecivicarchive.org/us/#c
+ oming
+URL:https://docs.house.gov/floor/
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-2026-12-28-hr6@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:On the House floor this week: H.R. 6
+DESCRIPTION:American Dream and Promise Act of 2027\nThe House posts its bil
+ ls for the week\, not a day or time for each.\nTimes can change\; the cham
+ ber's own schedule is the authority.\nPosted by the chamber: https://docs.
+ house.gov/floor/\nFrom The Civic Archive: https://thecivicarchive.org/us/#
+ coming
+URL:https://docs.house.gov/floor/
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-2026-12-28-hr7@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:On the House floor this week: H.R. 7
+DESCRIPTION:American Family Act\nThe House posts its bills for the week\, n
+ ot a day or time for each.\nTimes can change\; the chamber's own schedule 
+ is the authority.\nPosted by the chamber: https://docs.house.gov/floor/\nF
+ rom The Civic Archive: https://thecivicarchive.org/us/#coming
+URL:https://docs.house.gov/floor/
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-2026-12-28-hr8@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:On the House floor this week: H.R. 8
+DESCRIPTION:Universal Background Checks Act\nThe House posts its bills for 
+ the week\, not a day or time for each.\nTimes can change\; the chamber's o
+ wn schedule is the authority.\nPosted by the chamber: https://docs.house.g
+ ov/floor/\nFrom The Civic Archive: https://thecivicarchive.org/us/#coming
+URL:https://docs.house.gov/floor/
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-2026-12-28-hres@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:On the House floor this week: H. Res. ___
+DESCRIPTION:Affirming that the American people have fundamental rights in t
+ he age of advanced AI\, and that these rights should inform commonsense an
+ d ironclad legislation as soon as possible.\nThe House posts its bills for
+  the week\, not a day or time for each.\nTimes can change\; the chamber's 
+ own schedule is the authority.\nPosted by the chamber: https://docs.house.
+ gov/floor/\nFrom The Civic Archive: https://thecivicarchive.org/us/#coming
+URL:https://docs.house.gov/floor/
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-2026-12-28-hres5@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:On the House floor this week: H. Res. 5
+DESCRIPTION:Adopting the Rules of the House of Representatives for the One 
+ Hundred Twentieth Congress\, and for other purposes.\nThe House posts its 
+ bills for the week\, not a day or time for each.\nTimes can change\; the c
+ hamber's own schedule is the authority.\nPosted by the chamber: https://do
+ cs.house.gov/floor/\nFrom The Civic Archive: https://thecivicarchive.org/u
+ s/#coming
+URL:https://docs.house.gov/floor/
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-2027-01-03@thecivicarchive.org
+DTSTAMP:20270102T064854Z
+SEQUENCE:1
+DTSTART:20270103T164500Z
+DTEND:20270103T174500Z
+SUMMARY:The Senate meets
+DESCRIPTION:The Senate meets\nMoved from an earlier time.\nTimes can change
+ \; the chamber's own schedule is the authority.\nPosted by the chamber: ht
+ tps://www.senate.gov/legislative/schedule/floor_schedule.htm\nFrom The Civ
+ ic Archive: https://thecivicarchive.org/us/#coming
+URL:https://www.senate.gov/legislative/schedule/floor_schedule.htm
+END:VEVENT
+END:VCALENDAR
